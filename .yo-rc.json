@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.16.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "trc-search-webpart",
+    "libraryId": "6d3c8a46-abe7-455a-b0a9-ead187e7ab66",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "TRC Search Webpart",
+    "solutionShortDescription": "TRC Search Webpart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

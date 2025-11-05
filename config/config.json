@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "trc-search-webpart-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/trcSearchWebpart/TrcSearchWebpartWebPart.js",
+          "manifest": "./src/webparts/trcSearchWebpart/TrcSearchWebpartWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "TrcSearchWebpartWebPartStrings": "lib/webparts/trcSearchWebpart/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "trc-search-webpart-client-side-solution",
+    "id": "6d3c8a46-abe7-455a-b0a9-ead187e7ab66",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "TRC Search Webpart description"
+      },
+      "longDescription": {
+        "default": "TRC Search Webpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "trc-search-webpart Feature",
+        "description": "The feature that activates elements of the trc-search-webpart solution.",
+        "id": "fffe1f35-4044-46a4-9ad7-741a5fc2d883",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/trc-search-webpart.sppkg"
+  }
+}
